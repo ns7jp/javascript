@@ -1,5 +1,8 @@
 # JavaScript基礎演習ポートフォリオ 〜未経験からサーバー構築エンジニアへ〜
 
+> [!NOTE]
+> **アーカイブ済み（2026-12-07）**：学習初期に作成した教材・演習で、現在は更新していません。作者は現在、社内ヘルプデスク・ITサポートの一次対応を志望しています。応募書類と主な資料は [ns7jp/ns7jp](https://github.com/ns7jp/ns7jp) をご覧ください。
+
 ![CI](https://github.com/ns7jp/javascript/actions/workflows/test.yml/badge.svg)
 
 ## このリポジトリについて
